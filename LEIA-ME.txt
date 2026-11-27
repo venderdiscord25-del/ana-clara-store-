@@ -1,0 +1,5 @@
+ANA CLARA STORE — FOTOS EM ALTA RESOLUÇÃO
+
+Este pacote preserva o layout original do site e substitui as imagens pequenas (240 px) pelas 10 fotos originais enviadas, recortadas para remover a interface do celular e exportadas em WebP de alta qualidade.
+
+Para publicar: envie o conteúdo desta pasta para a raiz do projeto ana-clara-store na Vercel/GitHub, substituindo index.html e a pasta assets.
